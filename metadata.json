@@ -1,0 +1,6 @@
+{
+  "name": "DineFlow Waiter Module",
+  "description": "Full-stack restaurant waiter management system with direct dashboard access, table assignments, complete Indian menu ordering, special instructions, kitchen order tracking, bill generation, and Cash/Card/UPI payment recording.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
